@@ -1,0 +1,10 @@
+- degree: "B.A. in Computing and Informatics"
+  school: "Rowan University"
+  honors: "3.8 GPA, magna cum laude"
+  # dates: "Month Year to Month Year"   # uncomment and edit to show dates
+  summary: "A broad information technology degree. Core coursework covered computer networks and data communication, databases, web development and data structures, with additional work in software engineering, database administration and cybersecurity."
+  highlights:
+    - "Led a team of four through the capstone, a semester-long simulated work project that ended with a working web application. I made training material and met with each teammate at every phase."
+    - "Designed a relational database to hold data from four different REST APIs for the capstone."
+    - "In my GIS course, mapped New Jersey supermarkets against socioeconomic data for each municipality, and wrote the scripts that collected the store locations."
+    - "Used R in an Advanced Programming Workshop to clean, analyze and visualize data."

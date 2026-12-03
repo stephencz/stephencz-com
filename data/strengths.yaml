@@ -1,0 +1,24 @@
+- title: "Explaining things"
+  text: "Working at Lowe’s taught me that most people don’t need the technical answer. They need the one that gets them moving again. I try to find out what they’re actually doing first, then keep my answer simple. I practiced the same thing when I wrote up my bike-share analysis for a fictional marketing director who wanted answers, not R code."
+  link: "#experience"
+  linkText: "See my experience"
+
+- title: "Leading a team"
+  text: "For my capstone at Rowan I led a team of four through a semester-long project, from the first plan to the final demo. I made training material for the teammates who needed it, and I sat down with each person at every phase to help them through it. It’s probably the closest thing to support work I did at school: someone gets stuck, and the goal is to get them moving again without just doing it for them."
+  link: "/projects/rowan-capstone/"
+  linkText: "Read about the capstone"
+
+- title: "Being reliable"
+  text: "In my six months in the paint department at Lowe’s I was one of the top performers. I helped us pass every bay audit and never fall behind on freight. Support work is a lot of small jobs that have to be done properly, every day, and that’s the kind of work I do well."
+  link: "#experience"
+  linkText: "See my experience"
+
+- title: "Figuring out what’s wrong"
+  text: "My bike-share project began with five data files that wouldn’t combine. I went through them one column at a time to see where they disagreed, fixed each problem, and wrote down what I changed. Along the way I found 130 records that couldn’t be right, like trips that ended before they started. It isn’t a help desk ticket, but the habit is the same: look carefully before touching anything."
+  link: "/projects/cyclistic-bike-share/"
+  linkText: "Read the case study"
+
+- title: "Learning new tools"
+  text: "I’ve worked with React, Angular, Node.js, MySQL, PyQt, JavaFX and Jekyll in projects of my own, and a lot of that meant reading documentation, trying things and fixing what broke. I don’t know everything, but I’m comfortable not knowing something yet, and I know how to go find out."
+  link: "https://github.com/stephencz"
+  linkText: "Browse my GitHub"

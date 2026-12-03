@@ -1,0 +1,7 @@
+{{- with . -}}
+<ul class="chips" aria-label="Technologies">
+  {{- range . }}{{ $cat := (index site.Data.tech .) | default "other" }}
+  <li class="chip chip-{{ $cat }}">{{ . }}</li>
+  {{- end }}
+</ul>
+{{- end -}}

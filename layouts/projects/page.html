@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="case-study block first">
+  <p class="crumb"><a href="{{ "/#projects" | relURL }}">Back to all projects</a></p>
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Params.summary }}</p>
+  {{ partial "chips.html" .Params.stack }}
+  {{ with .Params.repos }}<p class="project-links">{{ range . }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}</p>
+  {{ else }}{{ with .Params.repo }}<p class="project-links"><a href="{{ . }}">{{ $.Params.repoLabel | default "Source on GitHub" }}</a></p>{{ end }}{{ end }}
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ end }}

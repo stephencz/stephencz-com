@@ -1,0 +1,28 @@
+baseURL = "https://stephencz.com/"
+languageCode = "en-us"
+title = "Stephen Czekalski"
+enableRobotsTXT = true
+disableKinds = ["RSS", "taxonomy", "term"]
+
+[markup]
+  [markup.highlight]
+    codeFences = false
+  [markup.goldmark.renderer]
+    unsafe = false
+
+[params]
+  description = "Stephen Czekalski, entry-level IT support candidate. B.A. in Computing and Informatics from Rowan University, with customer service experience and hands-on projects in Python, databases and web development."
+  role = "Entry-level IT support"
+  availability = "Open to help desk and IT support roles"
+  tabTitle = "Entry-Level IT Support"
+
+  github   = "https://github.com/stephencz"
+  linkedin = "https://www.linkedin.com/in/sczekalski/"
+  kaggle   = "https://www.kaggle.com/stephenczekalski"
+
+  # Optional. Leave empty to hide.
+  email  = "stephencze@gmail.com"
+  resume = "/Stephen-Czekalski-Resume.pdf"   # the file lives in /static
+
+  # The Google Form from your current site. Set to "" to hide the embed.
+  contactForm = "https://docs.google.com/forms/d/e/1FAIpQLSckNfAYq4u-AZg5BPUYHPmIhBMkHF_Ou-_ZPElvrj9jcu9WIA/viewform"

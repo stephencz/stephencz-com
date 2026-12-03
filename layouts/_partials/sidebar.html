@@ -1,0 +1,31 @@
+{{- $home := "/" | relURL -}}
+<header class="sidebar">
+  <div class="identity">
+    {{ if fileExists "static/images/portrait.webp" -}}
+    <img class="portrait" src="{{ "images/portrait.webp" | relURL }}" alt="Portrait of Stephen Czekalski" width="96" height="96">
+    {{- end }}
+    <a class="name" href="{{ $home }}">{{ site.Title }}</a>
+    <p class="role">{{ site.Params.role }}</p>
+    {{ with site.Params.availability }}<p class="availability">{{ . }}</p>{{ end }}
+  </div>
+
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="{{ $home }}#about">About</a></li>
+      <li><a href="{{ $home }}#why">Why me</a></li>
+      <li><a href="{{ $home }}#experience">Experience</a></li>
+      <li><a href="{{ $home }}#skills">Skills</a></li>
+      <li><a href="{{ $home }}#projects">Projects</a></li>
+      <li><a href="{{ $home }}#education">Education</a></li>
+      <li><a href="{{ $home }}#certifications">Certifications</a></li>
+      <li><a href="{{ $home }}#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <ul class="elsewhere" aria-label="Profiles">
+    {{ with site.Params.github }}<li><a href="{{ . }}" rel="me">GitHub</a></li>{{ end }}
+    {{ with site.Params.linkedin }}<li><a href="{{ . }}" rel="me">LinkedIn</a></li>{{ end }}
+    {{ with site.Params.kaggle }}<li><a href="{{ . }}" rel="me">Kaggle</a></li>{{ end }}
+    {{ with site.Params.resume }}<li><a href="{{ . | relURL }}">Resume (PDF)</a></li>{{ end }}
+  </ul>
+</header>

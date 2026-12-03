@@ -1,0 +1,44 @@
+# Maps a technology name to a color category: language, framework, data, tool.
+# Anything not listed here gets a neutral gray chip.
+Python: language
+R: language
+Java: language
+JavaScript: language
+TypeScript: language
+Ruby: language
+PHP: language
+
+React: framework
+Redux: framework
+Angular: framework
+Node.js: framework
+Express: framework
+LibGDX: framework
+Scene2D: framework
+Jekyll: framework
+Gatsby: framework
+
+REST APIs: data
+REST API: data
+JSON: data
+CSV: data
+MySQL: data
+MariaDB: data
+Relational database: data
+dplyr: data
+ggplot2: data
+
+R Studio: tool
+Kaggle: tool
+Gradle: tool
+
+PyQt6: framework
+JavaFX: framework
+pynput: framework
+Compodoc: tool
+BeautifulSoup: tool
+ArcGIS: tool
+matplotlib: data
+GraphQL: data
+CSS: language
+Sass: language

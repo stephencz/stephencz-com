@@ -1,0 +1,11 @@
+- role: "Sales Associate, Paint Department"
+  org: "Lowe’s Home Improvement"
+  length: "Six months"
+  # dates: "Month Year to Month Year"   # uncomment and edit to show dates
+  bullets:
+    - "One of the top performers in the department."
+    - "Helped the department pass every bay audit and never fall behind on freight."
+    - "Helped customers figure out what they needed, usually by asking what they were trying to do before suggesting anything."
+    - "Explained products in plain language so people could finish their projects."
+    - "Matched and mixed paint orders, where a small mistake means wasted paint and an annoyed customer."
+  takeaway: "The biggest thing I took from it: people usually aren’t upset with you, they’re upset with their problem. It helps to stay calm and stay on their side."

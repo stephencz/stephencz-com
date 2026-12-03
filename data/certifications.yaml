@@ -1,0 +1,17 @@
+- name: "Google Data Analytics Professional Certificate"
+  issuer: "Google, via Coursera"
+  url: "https://www.coursera.org/professional-certificates/google-data-analytics"
+  summary: "Hands-on work across the full analytics process."
+  highlights:
+    - "Defined business questions, then cleaned and transformed data."
+    - "Analyzed data with SQL and R."
+    - "Built dashboards and reports in Tableau and spreadsheets."
+
+- name: "Microsoft Excel Professional Certificate"
+  issuer: "Microsoft, via Coursera"
+  url: "https://www.coursera.org/professional-certificates/microsoft-excel-skills"
+  summary: "Advanced Excel for analysis, automation and reporting."
+  highlights:
+    - "Core and advanced functions, pivot tables and data cleaning."
+    - "Macros and VBA to automate repetitive tasks."
+    - "Interactive dashboards for dynamic reporting."

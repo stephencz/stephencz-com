@@ -1,0 +1,11 @@
+{{ range (where site.RegularPages "Section" "projects").ByWeight }}
+<article class="project">
+  <h3>{{ if .Params.caseStudy }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}<a href="{{ .Params.repo }}">{{ .Title }}</a>{{ end }}</h3>
+  <p>{{ .Params.summary }}</p>
+  {{ partial "chips.html" .Params.stack }}
+  <p class="project-links">
+    {{ if .Params.caseStudy }}<a href="{{ .RelPermalink }}">Read the case study</a>{{ end }}
+    {{ with .Params.repos }}{{ range . }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}{{ else }}{{ $label := .Params.repoLabel | default "Source on GitHub" }}{{ with .Params.repo }}<a href="{{ . }}">{{ $label }}</a>{{ end }}{{ end }}
+  </p>
+</article>
+{{ end }}

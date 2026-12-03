@@ -1,0 +1,59 @@
+- group: Support fundamentals
+  color: amber
+  items:
+    - name: Team leadership
+      evidence: "Led a four-person capstone team, with training material and one-on-one check-ins at every phase."
+      link: /projects/rowan-capstone/
+    - name: Customer communication
+      evidence: "Six months at Lowe’s helping people who weren’t sure what they needed."
+      link: "#experience"
+    - name: Troubleshooting
+      evidence: "Worked out why five data files wouldn’t combine and fixed each cause."
+      link: /projects/cyclistic-bike-share/
+    - name: Training and documentation
+      evidence: "Wrote training material for my capstone teammates, and READMEs with setup steps for my own projects."
+      link: /projects/rowan-capstone/
+    - name: Excel and VBA
+      evidence: "Pivot tables, macros and dashboards, from the Microsoft Excel certificate."
+      link: "#certifications"
+
+- group: Systems and networking
+  color: green
+  items:
+    - name: Networking fundamentals
+      evidence: "Required networking and data communications coursework at Rowan."
+      link: "#education"
+    - name: Setting up a service
+      evidence: "Wrote the setup steps for a Node.js and MySQL API: an environment file for its settings, and a script that creates the database."
+      link: /projects/task-manager/
+    - name: Databases and SQL
+      evidence: "Designed a database fed by four APIs, and used SQL in the Google certificate."
+      link: /projects/rowan-capstone/
+    - name: Information security
+      evidence: "Cybersecurity coursework at Rowan. In my own projects I keep passwords out of the code, and I wrote up exactly what my keylogger-like writing app records."
+      link: /projects/wpm-trainer/
+
+- group: Programming
+  color: blue
+  items:
+    - name: Python
+      evidence: "Capstone scripts that collect API data for a database, and WPM Trainer, a desktop app built with PyQt6."
+      link: /projects/rowan-capstone/
+    - name: R
+      evidence: "Cleaned, analyzed and charted five quarters of bike-share data."
+      link: /projects/cyclistic-bike-share/
+    - name: JavaScript
+      evidence: "Wordathon, a React and Redux game, and the Node.js task manager backend."
+      link: /projects/wordathon/
+    - name: Java
+      evidence: "Maze Game, a LibGDX game that generates square and hexagonal mazes, and plaintext-writer, a JavaFX text editor."
+      link: /projects/maze-game/
+    - name: Algorithms
+      evidence: "Recursive backtracking and Aldous-Broder maze generators in Maze Game, written once for square and hexagonal grids."
+      link: /projects/maze-game/
+    - name: Ruby
+      evidence: "jekyll-chess, a plugin that anyone can add to their own site."
+      link: /projects/jekyll-chess/
+    - name: Git and GitHub
+      evidence: "More than 30 public repositories of coursework and side projects."
+      link: https://github.com/stephencz?tab=repositories

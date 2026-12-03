@@ -1,0 +1,100 @@
+{{ define "main" }}
+<section id="about" class="block first">
+  <h1>{{ .Params.headline }}</h1>
+  <div class="lead">{{ .Content }}</div>
+  <dl class="glance">
+    {{ range .Params.glance }}
+    <div><dt>{{ .label }}</dt><dd>{{ .value | markdownify }}</dd></div>
+    {{ end }}
+  </dl>
+</section>
+
+<section id="why" class="block">
+  <h2>Why I think I’d be a good fit</h2>
+  {{ range site.Data.strengths }}
+  {{ $link := .link }}
+  {{ if hasPrefix $link "/" }}{{ $link = $link | relURL }}{{ else if hasPrefix $link "#" }}{{ $link = printf "%s%s" ("/" | relURL) $link }}{{ end }}
+  <article class="strength">
+    <h3>{{ .title }}</h3>
+    <p>{{ .text }}</p>
+    <p class="project-links"><a href="{{ $link }}">{{ .linkText }}</a></p>
+  </article>
+  {{ end }}
+</section>
+
+<section id="experience" class="block">
+  <h2>Experience</h2>
+  {{ range site.Data.experience }}
+  <article class="entry">
+    <h3>{{ .role }}</h3>
+    <p class="entry-meta">{{ .org }}{{ with .dates }}, {{ . }}{{ end }}. {{ .length }}.</p>
+    <ul>{{ range .bullets }}<li>{{ . }}</li>{{ end }}</ul>
+    {{ with .takeaway }}<p class="takeaway">{{ . }}</p>{{ end }}
+  </article>
+  {{ end }}
+</section>
+
+<section id="skills" class="block">
+  <h2>Skills, and where I’ve used them</h2>
+  <p class="section-intro">Each one links to the project or coursework behind it.</p>
+  {{ range site.Data.skills }}
+  <div class="skill-group group-{{ .color | default "gray" }}">
+    <h3>{{ .group }}</h3>
+    <dl class="skills">
+      {{ range .items }}
+      {{ $link := .link }}
+      {{ if hasPrefix $link "/" }}{{ $link = $link | relURL }}{{ else if hasPrefix $link "#" }}{{ $link = printf "%s%s" ("/" | relURL) $link }}{{ end }}
+      <div class="skill">
+        <dt>{{ .name }}</dt>
+        <dd><a href="{{ $link }}">{{ .evidence }}</a></dd>
+      </div>
+      {{ end }}
+    </dl>
+  </div>
+  {{ end }}
+</section>
+
+<section id="projects" class="block">
+  <h2>Projects</h2>
+  {{ partial "projects-list.html" . }}
+</section>
+
+<section id="education" class="block">
+  <h2>Education</h2>
+  {{ range site.Data.education }}
+  <article class="entry">
+    <h3>{{ .degree }}</h3>
+    <p class="entry-meta">{{ .school }}{{ with .dates }}, {{ . }}{{ end }}. {{ .honors }}.</p>
+    <p>{{ .summary }}</p>
+    <ul>{{ range .highlights }}<li>{{ . }}</li>{{ end }}</ul>
+  </article>
+  {{ end }}
+</section>
+
+<section id="certifications" class="block">
+  <h2>Certifications</h2>
+  {{ range site.Data.certifications }}
+  <article class="entry">
+    <h3><a href="{{ .url }}">{{ .name }}</a></h3>
+    <p class="entry-meta">{{ .issuer }}</p>
+    <p>{{ .summary }}</p>
+    <ul>{{ range .highlights }}<li>{{ . }}</li>{{ end }}</ul>
+  </article>
+  {{ end }}
+</section>
+
+<section id="contact" class="block">
+  <h2>Contact</h2>
+  <p>If you’re hiring for an entry-level IT support role, or just want to say hello, here’s how to reach me:</p>
+  <ul class="contact-list">
+    {{ with site.Params.email }}<li><a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
+    {{ with site.Params.linkedin }}<li><a href="{{ . }}" rel="me">LinkedIn</a></li>{{ end }}
+    {{ with site.Params.github }}<li><a href="{{ . }}" rel="me">GitHub</a></li>{{ end }}
+    {{ with site.Params.resume }}<li><a href="{{ . | relURL }}">Resume (PDF)</a></li>{{ end }}
+  </ul>
+  {{ with site.Params.contactForm }}
+  <p>Or send a message with this form. If it doesn't load below, <a href="{{ . }}">open it in a new tab</a>.</p>
+  <iframe class="contact-form" src="{{ . }}?embedded=true" title="Contact form" loading="lazy">Loading form…</iframe>
+  {{ end }}
+</section>
+{{ end }}
