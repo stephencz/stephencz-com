@@ -11,10 +11,10 @@ disableKinds = ["RSS", "taxonomy", "term"]
     unsafe = false
 
 [params]
-  description = "Stephen Czekalski, entry-level IT support candidate. B.A. in Computing and Informatics from Rowan University, with customer service experience and hands-on projects in Python, databases and web development."
-  role = "Entry-level IT support"
-  availability = "Open to help desk and IT support roles"
-  tabTitle = "Entry-Level IT Support"
+  description = "Stephen Czekalski: Rowan University computing graduate (3.8 GPA) seeking entry-level IT and office roles. Customer service experience, Excel and SQL skills, and hands-on technical projects."
+  role = "IT and office roles"
+  availability = "Open to entry-level IT and office roles"
+  tabTitle = "IT and Office Roles"
 
   github   = "https://github.com/stephencz"
   linkedin = "https://www.linkedin.com/in/sczekalski/"

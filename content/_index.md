@@ -1,23 +1,21 @@
 ---
 title: "Home"
-headline: "Hi, I’m Stephen. I’m looking for my first IT support job."
+headline: "Computing graduate seeking entry-level IT and office roles."
 glance:
   - label: Looking for
-    value: "Help desk and IT support roles."
+    value: "Entry-level IT roles (help desk, IT support) and office roles (administrative, data entry)."
   - label: Degree
-    value: "B.A. in Computing and Informatics, Rowan University. 3.8 GPA, magna cum laude."
+    value: "B.A., Computing and Informatics, Rowan University. 3.8 GPA, magna cum laude."
   - label: Experience
-    value: "Six months in the paint department at Lowe’s, as one of its top performers."
+    value: "Sales Associate, Lowe’s (6 months). One of the department’s top performers."
   - label: Leadership
-    value: "Led a four-person team through a semester-long capstone project."
+    value: "Led a four-person team on a semester-long capstone."
   - label: Certifications
-    value: "Google Data Analytics Professional. Microsoft Excel Professional."
+    value: "Google Data Analytics. Microsoft Excel. (Both Professional Certificates.)"
   - label: Code
     value: "[github.com/stephencz](https://github.com/stephencz)"
 ---
 
-I have a B.A. in Computing and Informatics from Rowan University, where I studied networking, databases, web development and security. I haven't worked a help desk yet, but I've spent a lot of time on the two parts of the job I think matter most: figuring out why something isn't working, and explaining it to someone who just wants it fixed.
+I have a B.A. in Computing and Informatics from Rowan University, with coursework in networking, databases, web development and security. I've put it to use leading a four-person capstone team, building my own software projects, and earning certificates in Excel and data analytics.
 
-I got most of that practice in three places: leading a four-person team through my capstone at Rowan, building projects of my own, and working six months in the paint department at Lowe's, where people came in unsure what they needed and I helped them work it out.
-
-I'm looking for an entry-level IT support role where I can learn from people who know more than I do, and be helpful while I do.
+At Lowe's I helped customers work out what they needed and explained products in plain terms. I'm looking to bring the same approach to an IT support or office role.

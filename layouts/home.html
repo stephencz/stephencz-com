@@ -10,7 +10,7 @@
 </section>
 
 <section id="why" class="block">
-  <h2>Why I think I’d be a good fit</h2>
+  <h2>Why hire me</h2>
   {{ range site.Data.strengths }}
   {{ $link := .link }}
   {{ if hasPrefix $link "/" }}{{ $link = $link | relURL }}{{ else if hasPrefix $link "#" }}{{ $link = printf "%s%s" ("/" | relURL) $link }}{{ end }}
@@ -35,8 +35,8 @@
 </section>
 
 <section id="skills" class="block">
-  <h2>Skills, and where I’ve used them</h2>
-  <p class="section-intro">Each one links to the project or coursework behind it.</p>
+  <h2>Skills</h2>
+  <p class="section-intro">Each skill links to the project or course where I used it.</p>
   {{ range site.Data.skills }}
   <div class="skill-group group-{{ .color | default "gray" }}">
     <h3>{{ .group }}</h3>
@@ -85,7 +85,7 @@
 
 <section id="contact" class="block">
   <h2>Contact</h2>
-  <p>If you’re hiring for an entry-level IT support role, or just want to say hello, here’s how to reach me:</p>
+  <p>Hiring for an IT or office role? Here’s how to reach me:</p>
   <ul class="contact-list">
     {{ with site.Params.email }}<li><a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
     {{ with site.Params.linkedin }}<li><a href="{{ . }}" rel="me">LinkedIn</a></li>{{ end }}
@@ -93,7 +93,7 @@
     {{ with site.Params.resume }}<li><a href="{{ . | relURL }}">Resume (PDF)</a></li>{{ end }}
   </ul>
   {{ with site.Params.contactForm }}
-  <p>Or send a message with this form. If it doesn't load below, <a href="{{ . }}">open it in a new tab</a>.</p>
+  <p>Or use the form below. If it doesn't load, <a href="{{ . }}">open it in a new tab</a>.</p>
   <iframe class="contact-form" src="{{ . }}?embedded=true" title="Contact form" loading="lazy">Loading form…</iframe>
   {{ end }}
 </section>

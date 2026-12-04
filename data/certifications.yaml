@@ -1,7 +1,7 @@
 - name: "Google Data Analytics Professional Certificate"
   issuer: "Google, via Coursera"
   url: "https://www.coursera.org/professional-certificates/google-data-analytics"
-  summary: "Hands-on work across the full analytics process."
+  summary: "Full analytics workflow, from business question to dashboard."
   highlights:
     - "Defined business questions, then cleaned and transformed data."
     - "Analyzed data with SQL and R."
